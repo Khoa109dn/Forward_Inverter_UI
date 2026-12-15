@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="12/15/26||11:06:37" using="Simscape Multibody Link Version 7.4" from="SolidWorks 34.3.2"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="123456" uid="123456" version="258">
+<AssemblyFile name="123456.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step-1" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step-1" entityUid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.011870000000000006 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step-1" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step-1" entityUid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.011870000000000047 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step-2" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step-2" entityUid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.011870000000079151 -4.3068326682771385e-13 1.809663530139043e-14</Translation>
+</Transform>
+</Instance>
+<Instance name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step-2" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step-2" entityUid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.011870000000079983 -4.3491599210909726e-13 1.8207657603853072e-14</Translation>
+</Transform>
+</Instance>
+<Instance name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step-2" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step-2" entityUid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.011869999999949643 0.0010000000002761723 1.0857981180834031e-13</Translation>
+</Transform>
+</Instance>
+<Instance name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step-2" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step-2" entityUid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.01186999999994709 0.0010000000004790552 1.1157741397482823e-13</Translation>
+</Transform>
+</Instance>
+<Instance name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step-2" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step-2" entityUid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.011870000000078984 2.7716671497434454e-13 1.8429702208779984e-14</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>123456</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident12">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step-1</Uid>
+</InstancePath>
+<Position>0.11 0.0930646901324403 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>123456</Uid>
+</InstancePath>
+<Position>0.12187000000000001 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident13">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step-1</Uid>
+</InstancePath>
+<Position>-0.0930646901324403 0.11 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>123456</Uid>
+</InstancePath>
+<Position>0 0.11 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step-1</Uid>
+</InstancePath>
+<Position>-0.12043835312246301 -0.12469316938369901 0.254</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step-1</Uid>
+</InstancePath>
+<Position>-0.12109191070279859 0 0.254</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident15">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step-1</Uid>
+</InstancePath>
+<Position>-0.12043835312246301 -0.12469316938369901 0.254</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step-1</Uid>
+</InstancePath>
+<Position>-0.12109191070279859 0 0.254</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident16">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step-1</Uid>
+</InstancePath>
+<Position>0 0 0.19972624331495847</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step-1</Uid>
+</InstancePath>
+<Position>0 0 0.27765952871229377</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident17">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step-1</Uid>
+</InstancePath>
+<Position>0.14999999999999999 0.094500000000000001 0.63400000000000001</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step-2</Uid>
+</InstancePath>
+<Position>0.14999999999999999 0.094500000000000001 0.54400000000000004</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident18">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step-1</Uid>
+</InstancePath>
+<Position>0.14999999999999999 0.1080697989934052 0.54400000000000004</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step-2</Uid>
+</InstancePath>
+<Position>0.14999999999999986 0.071887891365578882 0.54400000000001558</Position>
+<Axis>1.8904720473648962e-14 1 7.9399825989325638e-13</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident19">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step-2</Uid>
+</InstancePath>
+<Position>0.14999999999999999 0.070000000000000007 1.119</Position>
+<Axis>3.18801253152842e-16 1 -3.1366427846084303e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step-2</Uid>
+</InstancePath>
+<Position>0.15582143372177951 0.070000000000000007 1.1987879120507801</Position>
+<Axis>-1.4122137799766119e-16 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident20">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step-2</Uid>
+</InstancePath>
+<Position>0.14999999999999999 -0.054356564210088498 1.119</Position>
+<Axis>0 -1 3.5823666982362802e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step-2</Uid>
+</InstancePath>
+<Position>0.14999999999999999 0.059556918561798913 1.119</Position>
+<Axis>4.525667310240635e-16 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident21">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step-2</Uid>
+</InstancePath>
+<Position>0.31419906874411441 0 1.159</Position>
+<Axis>-1 -4.5774097454595991e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step-2</Uid>
+</InstancePath>
+<Position>0.26098574930919305 1.2728028261860082e-16 1.159</Position>
+<Axis>1 -2.0924753911057419e-16 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident22">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step-2</Uid>
+</InstancePath>
+<Position>0.27950000000000003 -1.0504582828765707e-16 1.159</Position>
+<Axis>1 -3.18801253152842e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step-2</Uid>
+</InstancePath>
+<Position>0.27950000000000003 1.2340622122306184e-16 1.159</Position>
+<Axis>-1 2.0924753911057397e-16 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident23">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step-2</Uid>
+</InstancePath>
+<Position>0.86950000000000005 0.028000000000000001 1.159</Position>
+<Axis>-1.3125169919886257e-16 -1 -3.5429165998412499e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step-2</Uid>
+</InstancePath>
+<Position>0.82499999999999996 0.027 1.159</Position>
+<Axis>2.4827830861363146e-16 1 4.9764473089829393e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident24">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step-2</Uid>
+</InstancePath>
+<Position>0.82499999999999996 -0.043499999999999997 1.159</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step-2</Uid>
+</InstancePath>
+<Position>0.82499999999999996 -0.038181490775379606 1.159</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident25">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step-2</Uid>
+</InstancePath>
+<Position>0.90400000000000003 -6.3837823915946501e-16 1.1890000000000001</Position>
+<Axis>-1 2.4827830861363146e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step-2</Uid>
+</InstancePath>
+<Position>0.90400000000000003 1.0720591081536668e-15 1.159</Position>
+<Axis>1 -1.77337989423862e-16 -2.5257219506626504e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident26">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step-2</Uid>
+</InstancePath>
+<Position>0.92299074234784606 -3.2417644957316583e-16 1.1590000000000003</Position>
+<Axis>-1 2.4827830861363235e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step-2</Uid>
+</InstancePath>
+<Position>0.90300000000000002 -3.2027332175221801e-16 1.159</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>13.188090882769593</Mass>
+<CenterOfMass>-0.02205282127503887 -0.0006449413380432169 0.12761331038974635</CenterOfMass>
+<Inertia>0.11234046153217501 0.14155384636171167 0.11758589323049386 0.0001687928907626861 -0.0033829023130613348 -0.00064205733942912816</Inertia>
+</MassProperties>
+<GeometryFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link0.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Specular r="0.42156862745098039" g="0.42156862745098039" b="0.42156862745098039" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>16.33536587431427</Mass>
+<CenterOfMass>0.037917473192849237 -0.00078435130395652312 0.39989013545971541</CenterOfMass>
+<Inertia>0.33228925928973829 0.25390199651033851 0.2976194112317479 -0.0019893243493578263 -0.073722451494383778 -0.0018830269916598856</Inertia>
+</MassProperties>
+<GeometryFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link1.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Specular r="0.42156862745098039" g="0.42156862745098039" b="0.42156862745098039" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>15.442077814450418</Mass>
+<CenterOfMass>0.13905219116271139 -0.00082235378223660465 0.78894169730735131</CenterOfMass>
+<Inertia>0.74686434850473593 0.69297507614449005 0.10331224006316951 -0.0060167836086629208 0.0029177796000042088 6.5844264430150562e-05</Inertia>
+</MassProperties>
+<GeometryFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link2.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Specular r="0.42156862745098039" g="0.42156862745098039" b="0.42156862745098039" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>4.4211142155826035</Mass>
+<CenterOfMass>0.15582828066484233 -0.0013622929341706388 1.1303912203528774</CenterOfMass>
+<Inertia>0.014833021976993585 0.025924014053916217 0.022585666651202534 -0.00011026929288220279 -0.0015482000827290979 3.3721772675562994e-06</Inertia>
+</MassProperties>
+<GeometryFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link3.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Specular r="0.42156862745098039" g="0.42156862745098039" b="0.42156862745098039" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>5.1038012996390814</Mass>
+<CenterOfMass>0.5909298977876225 -0.0030997113174143359 1.1603546141677294</CenterOfMass>
+<Inertia>0.010442301772027875 0.11780577135049063 0.12015725263859717 -1.5084846476983473e-05 -0.00033343677873723106 0.0017826331654144018</Inertia>
+</MassProperties>
+<GeometryFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link4.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.72598464704981691</Mass>
+<CenterOfMass>0.8324983896354673 -0.0023894067913859574 1.1590713210291204</CenterOfMass>
+<Inertia>0.00063725315547644786 0.0016273515522795244 0.0014634901434501925 1.0339707295580321e-06 -8.9255515500752874e-07 -2.5529692605261506e-05</Inertia>
+</MassProperties>
+<GeometryFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link5.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.84313725490196079" b="0.84313725490196079" a="1"/>
+<Specular r="0.42156862745098039" g="0.42156862745098039" b="0.42156862745098039" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step" uid="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.046901935811941402</Mass>
+<CenterOfMass>0.91200246774562432 1.7534704880241485e-05 1.1589429208360646</CenterOfMass>
+<Inertia>2.180851635798908e-05 1.2053368455542474e-05 1.2195950114453126e-05 1.5841540010059654e-08 1.4238983504981176e-08 -6.085737812857663e-09</Inertia>
+</MassProperties>
+<GeometryFile name="IRB1300 Type A_7&amp;12Kg-1400-IP40IP67CR-STD_OC_00_link6.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.50196078431372548" g="0.50196078431372548" b="0.50196078431372548" a="1"/>
+<Diffuse r="0.50196078431372548" g="0.50196078431372548" b="0.50196078431372548" a="1"/>
+<Specular r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
