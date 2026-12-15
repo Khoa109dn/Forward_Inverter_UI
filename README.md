@@ -117,5 +117,5 @@ gui_irb1300
 ---
 
 ## 7. Minh họa giao diện & Mô phỏng 3D
+<img width="1917" height="1092" alt="UI" src="https://github.com/user-attachments/assets/04655555-86cd-4be8-83c2-567d3893d57d" />
 
-*(Bạn có thể chụp ảnh màn hình GUI `gui_irb1300` và cửa sổ 3D Mechanics Explorer hoặc quay GIF rồi kéo thả trực tiếp vào đây khi sửa `README.md` trên GitHub để người xem thấy trực quan hơn.)*
